@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogwarts Acceptance Letter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quintessential&family=Cinzel:wght@400;500;600&family=Cinzel+Decorative:wght@400;700&family=UnifrakturMaguntia&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@700&family=MedievalSharp&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+</head>
+<body>
+    <!-- Dark room with candlelight -->
+    <div class="dark-background">
+        <div class="candles-container" id="candlesContainer"></div>
+    </div>
+    
+    <div class="parchment">
+        <div class="letter-container">
+            <!-- Hogwarts Crest -->
+            <div class="crest">
+                <img src="logo-hw.png" alt="Hogwarts School Crest" class="crest-image">
+            </div>
+
+            <!-- School Header -->
+            <div class="school-header">
+                <h1>HOGWARTS SCHOOL <span class="of">of</span></h1>
+                <h2>WITCHCRAFT <span class="and">and</span> WIZARDRY</h2>
+            </div>
+
+            <!-- Headmaster Info -->
+            <div class="headmaster-info">
+                <p class="headmaster-title">HEADMASTER: ALBUS DUMBLEDORE</p>
+                <p class="headmaster-details">
+                    (Order of Merlin, First Class, Grand Sorc., Chf. Warlock,<br>
+                    Supreme Mugwump, International Confed. of Wizards)
+                </p>
+            </div>
+
+            <!-- Letter Content -->
+            <div class="letter-content">
+                <div class="greeting">
+                    Dear <span class="recipient-title">Mr/Ms</span> 
+                    <input type="text" id="recipientName" class="name-input" placeholder="Enter your name">
+                </div>
+
+                <p class="letter-text">
+                    We are pleased to inform you that you have been accepted at
+                    Hogwarts School of Witchcraft and Wizardry. Please find enclosed
+                    a list of all necessary books and equipment.
+                </p>
+
+                <p class="letter-text">
+                    Term begins on 1 September. We await your owl by no later
+                    than 31 July.
+                </p>
+
+                <div class="signature-section">
+                    <p class="yours-sincerely">Yours sincerely,</p>
+                    <div class="signature">Minerva McGonagall</div>
+                    <p class="deputy-title">
+                        Minerva McGonagall<br>
+                        Deputy Headmistress
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
